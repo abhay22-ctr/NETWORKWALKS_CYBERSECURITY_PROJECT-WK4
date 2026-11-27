@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This repository documents my Week 4 penetration testing exercise for the Networkwalks Cybersecurity Training Program – Batch B083.
+This repository documents my Week 4 penetration testing exercise for the Networkwalks Cybersecurity Training Program – Batch B084.
 
 The project focused on a black-box web application penetration testing assessment of the Mediroza General Hospital lab environment.
 
