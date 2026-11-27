@@ -92,7 +92,3 @@ No confidential patient records, credentials or database dumps are included in t
 - Understood the security impact of directory listing and backup exposure.
 - Improved vulnerability documentation and penetration testing reporting.
 
-
-LinkedIn: [Ayush Bhardwaj](https://www.linkedin.com/)
-
----
